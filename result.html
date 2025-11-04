@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sleeping Disorder Result</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container frosted">
+    <h1>🧠 Sleeping Disorder Prediction Result</h1>
+    <p class="result-text">{{ result }}</p>
+    <a href="{{ url_for('home') }}" class="predict-btn">← Back</a>
+  </div>
+</body>
+</html>

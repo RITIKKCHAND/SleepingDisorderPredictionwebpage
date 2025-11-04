@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sleeping Disorder Prediction</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container frosted">
+    <h1>🧠 Sleeping Disorder Prediction</h1>
+    <form action="{{ url_for('predict') }}" method="POST">
+      <input type="number" name="age" placeholder="Age" required>
+
+      <select name="gender" required>
+        <option value="">Select Gender</option>
+        <option value="0">Female</option>
+        <option value="1">Male</option>
+      </select>
+
+      <select name="occupation" required>
+        <option value="">Occupation</option>
+        <option value="0">Doctor</option>
+        <option value="1">Engineer</option>
+        <option value="2">Teacher</option>
+        <option value="3">Student</option>
+        <option value="4">Other</option>
+      </select>
+
+      <input type="number" step="0.1" name="sleep_duration" placeholder="Sleep Duration (hrs)" required>
+      <input type="number" name="quality_of_sleep" placeholder="Quality of Sleep (1-10)" required>
+      <input type="number" name="physical_activity_level" placeholder="Physical Activity Level (mins/day)" required>
+      <input type="number" name="stress_level" placeholder="Stress Level (1-10)" required>
+      
+      <select name="bmi_category" required>
+        <option value="">BMI Category</option>
+        <option value="0">Underweight</option>
+        <option value="1">Normal</option>
+        <option value="2">Overweight</option>
+        <option value="3">Obese</option>
+      </select>
+
+      <input type="number" name="heart_rate" placeholder="Heart Rate" required>
+      <input type="number" name="daily_steps" placeholder="Daily Steps" required>
+      <input type="number" name="systolic_bp" placeholder="Systolic BP" required>
+      <input type="number" name="diastolic_bp" placeholder="Diastolic BP" required>
+      <input type="number" name="caffeine_intake" placeholder="Caffeine Intake (cups/day)" required>
+
+      <button type="submit" class="predict-btn">Predict</button>
+    </form>
+  </div>
+</body>
+</html>
